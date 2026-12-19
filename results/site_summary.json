@@ -1,0 +1,17 @@
+{
+  "candidate_cells": 1439,
+  "rate_limit_per_100km2": 0.5226363221345812,
+  "cells_passing_screen": 1079,
+  "top_n": 50,
+  "top_n_failing_screen": 47,
+  "median_pred_boe_top_production_only": 437721.21006200113,
+  "median_pred_boe_top_screened": 370052.50045099476,
+  "median_rate_top_production_only": 7.413033802940545,
+  "median_rate_top_screened": 0.1961109427019963,
+  "production_cost_of_screen_pct": 15.459317039131237,
+  "wells": 4415,
+  "earthquakes": 805,
+  "spearman_boe_vs_quake_rate": 0.20659629988316222,
+  "pareto_cells": 17,
+  "site_model": "Random forest"
+}

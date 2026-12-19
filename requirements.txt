@@ -1,0 +1,10 @@
+numpy
+pandas
+openpyxl
+pyarrow
+scipy
+scikit-learn
+lightgbm
+pyproj
+geopandas
+matplotlib
