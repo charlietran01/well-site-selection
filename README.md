@@ -2,7 +2,7 @@
 
 Charlie Tran · Python · geospatial machine learning
 
-[Report (PDF)](report/report.pdf) · [Pipeline](run_pipeline.py) · [Results](results/)
+[Report (PDF)](report/report.pdf?raw=true) · [Pipeline](run_pipeline.py) · [Results](results/)
 
 ---
 
